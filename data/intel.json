@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-04T05:55:07Z",
- "kevCatalog": "2026.12.03",
- "kevCount": 1811,
+ "generated": "2026-12-05T14:18:10Z",
+ "kevCatalog": "2026.12.04",
+ "kevCount": 1814,
  "hibpCount": 1059,
- "windowStart": "2025-12-04",
+ "windowStart": "2025-12-05",
  "sources": {
   "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "hibp": "https://haveibeenpwned.com/PwnedWebsites",
@@ -17,10 +17,17 @@
    "domain": "microsoft.com",
    "kev": {
     "vendor": "Microsoft",
-    "total": 391,
-    "last12m": 42,
+    "total": 392,
+    "last12m": 43,
     "ransomware12m": 4,
     "recent": [
+     {
+      "cve": "CVE-2026-139934",
+      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "product": "Azure API Management (APIM)",
+      "added": "2026-12-04",
+      "ransomware": false
+     },
      {
       "cve": "CVE-2026-124194",
       "name": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
@@ -45,13 +52,6 @@
      {
       "cve": "CVE-2026-81963",
       "name": "Microsoft Windows Link Following Vulnerability",
-      "product": "Windows",
-      "added": "2026-09-08",
-      "ransomware": false
-     },
-     {
-      "cve": "CVE-2026-85880",
-      "name": "Microsoft Windows Heap-Based Buffer Overflow Vulnerability",
       "product": "Windows",
       "added": "2026-09-08",
       "ransomware": false
