@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-07T16:55:48Z",
- "kevCatalog": "2026.12.04",
- "kevCount": 1814,
+ "generated": "2026-12-08T16:38:24Z",
+ "kevCatalog": "2026.12.07",
+ "kevCount": 1815,
  "hibpCount": 1060,
- "windowStart": "2025-12-07",
+ "windowStart": "2025-12-08",
  "sources": {
   "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "hibp": "https://haveibeenpwned.com/PwnedWebsites",
@@ -17,10 +17,17 @@
    "domain": "microsoft.com",
    "kev": {
     "vendor": "Microsoft",
-    "total": 392,
-    "last12m": 43,
+    "total": 393,
+    "last12m": 44,
     "ransomware12m": 4,
     "recent": [
+     {
+      "cve": "CVE-2026-145693",
+      "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "product": "Exchange Server",
+      "added": "2026-12-07",
+      "ransomware": false
+     },
      {
       "cve": "CVE-2026-139934",
       "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
@@ -47,13 +54,6 @@
       "name": "Microsoft SharePoint Code Injection Vulnerability",
       "product": "SharePoint",
       "added": "2026-09-25",
-      "ransomware": false
-     },
-     {
-      "cve": "CVE-2026-81963",
-      "name": "Microsoft Windows Link Following Vulnerability",
-      "product": "Windows",
-      "added": "2026-09-08",
       "ransomware": false
      }
     ]
