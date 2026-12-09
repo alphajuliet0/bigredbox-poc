@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-08T16:38:24Z",
- "kevCatalog": "2026.12.07",
- "kevCount": 1815,
+ "generated": "2026-12-09T18:54:50Z",
+ "kevCatalog": "2026.12.09",
+ "kevCount": 1819,
  "hibpCount": 1060,
- "windowStart": "2025-12-08",
+ "windowStart": "2025-12-09",
  "sources": {
   "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "hibp": "https://haveibeenpwned.com/PwnedWebsites",
@@ -17,10 +17,17 @@
    "domain": "microsoft.com",
    "kev": {
     "vendor": "Microsoft",
-    "total": 393,
-    "last12m": 44,
+    "total": 394,
+    "last12m": 45,
     "ransomware12m": 4,
     "recent": [
+     {
+      "cve": "CVE-2026-142748",
+      "name": "Microsoft .NET Framework Code Injection Vulnerability",
+      "product": ".NET Framework",
+      "added": "2026-12-09",
+      "ransomware": false
+     },
      {
       "cve": "CVE-2026-145693",
       "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
@@ -47,13 +54,6 @@
       "name": "Microsoft Windows Command Injection Vulnerability",
       "product": "Windows",
       "added": "2026-10-13",
-      "ransomware": false
-     },
-     {
-      "cve": "CVE-2026-65660",
-      "name": "Microsoft SharePoint Code Injection Vulnerability",
-      "product": "SharePoint",
-      "added": "2026-09-25",
       "ransomware": false
      }
     ]
@@ -302,7 +302,7 @@
    "email": {
     "dmarc": "v=DMARC1;p=reject;pct=100;rua=mailto:c7xrs-8253@rua.dmarc.emailanalyst.com,mailto:dmarc@dropbox.com",
     "policy": "reject",
-    "spf": "v=spf1 ip4:45.58.64.0/20 ip4:185.45.8.0/22 ip4:162.125.0.0/16 ip4:199.47.216.0/22 ip4:108.160.160.0/20 ip4:205.189.0.0/24 ip4:160.34.15.16/28 ip4:52.5.134.202/32 ip4:205.220.162.87/32 ip4:205.220.174.83/32 ip4:167.89.98.146/32 ip4:167.89.89.46/32 ip4:167.89.96.134/32 ip4:159.183.109.97/32 ip4:149.72.220.85/32 ip4:159.183.15.144/32 ip4:159.183.2.51/32 ip4:159.183.2.58/32 ip6:2620:c6:8000::/48 include:amazonses.com include:_spf.google.com include:mail.zendesk.com include:mktomail.com include:rp.oracleemaildelivery.com exists:%{i}._spf.mta.salesforce.com ~all"
+    "spf": "v=spf1 ip4:45.58.64.0/20 ip4:185.45.8.0/22 ip4:162.125.0.0/16 ip4:199.47.216.0/22 ip4:108.160.160.0/20 ip4:205.189.0.0/24 ip4:160.34.15.16/28 ip4:52.5.134.202/32 ip4:205.220.162.87/32 ip4:205.220.174.83/32 ip4:167.89.98.146/32 ip4:167.89.89.46/32 ip4:167.89.96.134/32 ip4:159.183.109.97/32 ip4:149.72.220.85/32 ip4:159.183.15.144/32 ip4:159.183.2.51/32 ip4:159.183.2.58/32 ip6:2620:c6:8000::/48 include:amazonses.com include:_spf.google.com include:mail.zendesk.com include:mktomail.com include:rp.oracleemaildelivery.com exists:%%{i}._spf.mta.salesforce.com ~all"
    }
   },
   {
@@ -588,10 +588,17 @@
    "domain": "cisco.com",
    "kev": {
     "vendor": "Cisco",
-    "total": 104,
-    "last12m": 23,
+    "total": 105,
+    "last12m": 24,
     "ransomware12m": 2,
     "recent": [
+     {
+      "cve": "CVE-2026-131530",
+      "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "product": "Secure Email Gateway",
+      "added": "2026-12-09",
+      "ransomware": false
+     },
      {
       "cve": "CVE-2026-76466",
       "name": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
@@ -618,13 +625,6 @@
       "name": "Cisco Secure Email Gateway Relative Path Traversal Vulnerability",
       "product": "Secure Email Gateway",
       "added": "2026-10-14",
-      "ransomware": false
-     },
-     {
-      "cve": "CVE-2026-76504",
-      "name": "Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability",
-      "product": "Catalyst SD-WAN Manager",
-      "added": "2026-09-30",
       "ransomware": false
      }
     ]
