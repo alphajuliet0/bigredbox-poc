@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-09T18:54:50Z",
- "kevCatalog": "2026.12.09",
- "kevCount": 1819,
+ "generated": "2026-12-10T20:49:21Z",
+ "kevCatalog": "2026.12.10",
+ "kevCount": 1825,
  "hibpCount": 1060,
- "windowStart": "2025-12-09",
+ "windowStart": "2025-12-10",
  "sources": {
   "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "hibp": "https://haveibeenpwned.com/PwnedWebsites",
@@ -17,16 +17,23 @@
    "domain": "microsoft.com",
    "kev": {
     "vendor": "Microsoft",
-    "total": 394,
+    "total": 395,
     "last12m": 45,
-    "ransomware12m": 4,
+    "ransomware12m": 5,
     "recent": [
+     {
+      "cve": "CVE-2026-105519",
+      "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "product": "Windows",
+      "added": "2026-12-10",
+      "ransomware": false
+     },
      {
       "cve": "CVE-2026-142748",
       "name": "Microsoft .NET Framework Code Injection Vulnerability",
       "product": ".NET Framework",
       "added": "2026-12-09",
-      "ransomware": false
+      "ransomware": true
      },
      {
       "cve": "CVE-2026-145693",
@@ -47,13 +54,6 @@
       "name": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
       "product": "Office",
       "added": "2026-11-10",
-      "ransomware": false
-     },
-     {
-      "cve": "CVE-2026-96951",
-      "name": "Microsoft Windows Command Injection Vulnerability",
-      "product": "Windows",
-      "added": "2026-10-13",
       "ransomware": false
      }
     ]
@@ -533,10 +533,17 @@
    "domain": "fortinet.com",
    "kev": {
     "vendor": "Fortinet",
-    "total": 32,
-    "last12m": 10,
+    "total": 33,
+    "last12m": 11,
     "ransomware12m": 0,
     "recent": [
+     {
+      "cve": "CVE-2026-147577",
+      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "product": "FortiAnalyzer and FortiManager",
+      "added": "2026-12-10",
+      "ransomware": false
+     },
      {
       "cve": "CVE-2025-61624",
       "name": "Fortinet Multiple Products Path Traversal Vulnerability",
@@ -563,13 +570,6 @@
       "name": "Fortinet FortiOS Exposure of Sensitive Information to an Unauthorized Actor Vulnerability",
       "product": "FortiOS",
       "added": "2026-07-27",
-      "ransomware": false
-     },
-     {
-      "cve": "CVE-2026-25089",
-      "name": "Fortinet FortiSandbox OS Command Injection Vulnerability",
-      "product": "FortiSandbox",
-      "added": "2026-07-16",
       "ransomware": false
      }
     ]
