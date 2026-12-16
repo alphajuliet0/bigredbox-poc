@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:06:24Z",
+ "generated": "2026-12-16T15:56:37Z",
  "kevCatalog": "2026.12.15",
  "kevCount": 1828,
  "hibpCount": 1062,
@@ -319,7 +319,7 @@
    },
    "breaches": [],
    "email": {
-    "dmarc": "v=DMARC1; p=reject; sp=reject; adkim=r; aspf=r; rua=mailto:dmarc_rua@emaildefense.proofpoint.com; ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com; fo=1;",
+    "dmarc": "v=DMARC1; p=reject; sp=reject; fo=1; adkim=r; aspf=r; rua=mailto:dmarc_rua@emaildefense.proofpoint.com; ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com;",
     "policy": "reject",
     "spf": "v=spf1 include:%{ir}.%{v}.%{d}.spf.has.pphosted.com ip4:205.220.176.129 ip4:205.220.164.129 ip4:205.220.166.129 ip4:205.220.177.61 include:_spf.google.com -all"
    }
