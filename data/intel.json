@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-17T11:38:30Z",
- "kevCatalog": "2026.12.16",
- "kevCount": 1850,
+ "generated": "2026-12-18T11:15:23Z",
+ "kevCatalog": "2026.12.17",
+ "kevCount": 1853,
  "hibpCount": 1062,
- "windowStart": "2025-12-17",
+ "windowStart": "2025-12-18",
  "sources": {
   "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "hibp": "https://haveibeenpwned.com/PwnedWebsites",
@@ -589,7 +589,7 @@
    "kev": {
     "vendor": "Cisco",
     "total": 106,
-    "last12m": 25,
+    "last12m": 24,
     "ransomware12m": 2,
     "recent": [
      {
@@ -754,7 +754,7 @@
    "kev": {
     "vendor": "SonicWall",
     "total": 20,
-    "last12m": 6,
+    "last12m": 5,
     "ransomware12m": 2,
     "recent": [
      {
