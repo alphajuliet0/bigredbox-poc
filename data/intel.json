@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-23T12:15:42Z",
- "kevCatalog": "2026.12.22",
- "kevCount": 1863,
- "hibpCount": 1063,
- "windowStart": "2025-12-23",
+ "generated": "2026-12-24T12:23:31Z",
+ "kevCatalog": "2026.12.23",
+ "kevCount": 1867,
+ "hibpCount": 1064,
+ "windowStart": "2025-12-24",
  "sources": {
   "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "hibp": "https://haveibeenpwned.com/PwnedWebsites",
