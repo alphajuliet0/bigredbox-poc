@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-28T14:10:58Z",
- "kevCatalog": "2026.12.23",
- "kevCount": 1867,
- "hibpCount": 1066,
- "windowStart": "2025-12-28",
+ "generated": "2026-12-29T13:28:46Z",
+ "kevCatalog": "2026.12.28",
+ "kevCount": 1870,
+ "hibpCount": 1067,
+ "windowStart": "2025-12-29",
  "sources": {
   "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "hibp": "https://haveibeenpwned.com/PwnedWebsites",
@@ -753,10 +753,17 @@
    "domain": "sonicwall.com",
    "kev": {
     "vendor": "SonicWall",
-    "total": 20,
-    "last12m": 5,
+    "total": 21,
+    "last12m": 6,
     "ransomware12m": 2,
     "recent": [
+     {
+      "cve": "CVE-2026-152654",
+      "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "product": "SMA1000 Appliances",
+      "added": "2026-12-28",
+      "ransomware": false
+     },
      {
       "cve": "CVE-2026-19868",
       "name": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
@@ -781,13 +788,6 @@
      {
       "cve": "CVE-2026-15409",
       "name": "SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability",
-      "product": "SMA1000 Appliances",
-      "added": "2026-07-14",
-      "ransomware": true
-     },
-     {
-      "cve": "CVE-2026-15410",
-      "name": "SonicWall SMA1000 Appliances Code Injection Vulnerability",
       "product": "SMA1000 Appliances",
       "added": "2026-07-14",
       "ransomware": true
